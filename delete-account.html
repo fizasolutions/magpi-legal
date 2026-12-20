@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magpi — Delete your account</title>
+<style>
+  :root{
+    --ink:#09090B; --cream:#ECECEE; --dim:#A0A0AA; --muted:#71717A;
+    --faint:#52525B; --amber:#FF8A5C; --line:rgba(255,255,255,.08);
+    --sans:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+    line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:56px 22px 96px}
+
+  header{display:flex;align-items:center;gap:13px;margin-bottom:40px}
+  .mark{width:42px;height:42px;border-radius:12px;flex:none;
+    background:linear-gradient(140deg,#FFB07C,#FF8A5C)}
+  header b{font-size:19px;font-weight:650;letter-spacing:-.02em;display:block}
+  header span{font-size:12.5px;color:var(--muted)}
+
+  nav{display:flex;gap:8px;margin-bottom:44px;flex-wrap:wrap}
+  nav a{font-size:12.5px;font-weight:600;color:var(--dim);text-decoration:none;
+    padding:7px 13px;border:1px solid var(--line);border-radius:999px}
+  nav a:hover{color:var(--cream);border-color:rgba(255,255,255,.2)}
+  nav a.on{color:var(--amber);border-color:rgba(255,138,92,.4)}
+
+  h1{font-size:30px;font-weight:650;letter-spacing:-.03em;margin:0 0 10px}
+  .updated{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--faint);margin-bottom:30px}
+  h2{font-size:19px;font-weight:650;letter-spacing:-.02em;margin:42px 0 14px;
+    padding-top:26px;border-top:1px solid var(--line)}
+  p,li{font-size:15px;color:var(--dim)}
+  p{margin:0 0 14px}
+  strong{color:var(--cream);font-weight:600}
+  a{color:var(--amber)}
+
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 20px}
+  ol.steps li{counter-increment:s;position:relative;padding-left:46px;margin-bottom:16px}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:-1px;
+    width:30px;height:30px;border-radius:9px;background:rgba(255,138,92,.12);
+    border:1px solid rgba(255,138,92,.3);color:var(--amber);
+    font-size:14px;font-weight:700;display:grid;place-items:center}
+
+  table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:14.5px}
+  th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--faint);font-weight:500}
+  td{color:var(--dim)}
+  td:first-child{color:var(--cream);font-weight:550}
+
+  .callout{border:1px solid rgba(255,138,92,.28);background:rgba(255,138,92,.06);
+    border-radius:14px;padding:17px 19px;margin:0 0 22px}
+  .callout p{margin:0;font-size:14.5px}
+  .callout strong{color:var(--amber)}
+
+  footer{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);
+    font-size:12.5px;color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="mark"></span>
+    <div>
+      <b>Magpi</b>
+      <span>by Fiza Solutions</span>
+    </div>
+  </header>
+
+  <nav>
+    <a href="./">Privacy Policy</a>
+    <a href="./#terms">Terms of Service</a>
+    <a class="on" href="./delete-account.html">Delete your account</a>
+  </nav>
+
+  <h1>Delete your Magpi account</h1>
+  <div class="updated">Last updated 20 December 2026</div>
+
+  <p>This page explains how to delete your <strong>Magpi</strong> account, an
+  app published by <strong>Fiza Solutions</strong>, and exactly what happens to
+  your data when you do.</p>
+
+  <div class="callout">
+    <p><strong>Deletion is permanent.</strong> Your collection, binders,
+    wishlist and listings cannot be recovered afterwards, and your username is
+    released for someone else to take.</p>
+  </div>
+
+  <h2>Option 1 — delete it yourself, in the app</h2>
+
+  <ol class="steps">
+    <li>Open <strong>Magpi</strong> and make sure you are signed in.</li>
+    <li>Tap <strong>Profile</strong> in the bottom bar.</li>
+    <li>Tap <strong>Account &amp; security</strong>.</li>
+    <li>Scroll to the bottom and tap <strong>Delete account</strong>.</li>
+    <li>That opens this page, where you can send the request.</li>
+  </ol>
+
+  <p>The in-app button brings you here, to the request route below. We are
+  building full one-tap deletion inside the app; until it ships, the email
+  request is the route, and we treat it with the same deadlines.</p>
+
+  <h2>Option 2 — ask us to delete it</h2>
+
+  <p>If you cannot sign in, or you no longer have the app installed, email
+  <a href="mailto:fiza321456@gmail.com">fiza321456@gmail.com</a> from the
+  address on the account, with <strong>"Delete my account"</strong> as the
+  subject.</p>
+
+  <p>We will confirm within <strong>7 days</strong> and complete the deletion
+  within <strong>30 days</strong>. We may ask one question to confirm the
+  request really comes from you — we will never ask for your password.</p>
+
+  <h2>What is deleted, and what is kept</h2>
+
+  <table>
+    <tr><th>Data</th><th>What happens</th></tr>
+    <tr>
+      <td>Account and sign-in details</td>
+      <td>Deleted immediately</td>
+    </tr>
+    <tr>
+      <td>Profile — name, username, city, bio</td>
+      <td>Deleted immediately. The username becomes available to others</td>
+    </tr>
+    <tr>
+      <td>Your collection, binders and wishlist</td>
+      <td>Deleted immediately and cannot be recovered</td>
+    </tr>
+    <tr>
+      <td>Your listings and their photos</td>
+      <td>Removed from the app immediately</td>
+    </tr>
+    <tr>
+      <td>Phone number</td>
+      <td>Deleted immediately</td>
+    </tr>
+    <tr>
+      <td>Messages you sent</td>
+      <td>Removed from your account immediately. The copy held in the other
+      collector's conversation is kept for up to <strong>12 months</strong>, so
+      that abuse and fraud reports can still be investigated</td>
+    </tr>
+    <tr>
+      <td>Records of which listings you revealed contact details for</td>
+      <td>Kept for up to <strong>12 months</strong> for the same reason, then
+      deleted</td>
+    </tr>
+    <tr>
+      <td>Crash and diagnostic logs</td>
+      <td>Not linked to your account. Deleted automatically within
+      <strong>90 days</strong></td>
+    </tr>
+    <tr>
+      <td>Encrypted backups</td>
+      <td>Fully purged within <strong>30 days</strong> of deletion</td>
+    </tr>
+  </table>
+
+  <p>Nothing is kept for marketing, and nothing is sold or passed to anyone
+  else at any point. The only data held beyond the deletion is the safety
+  record described above, and it is deleted when its period ends.</p>
+
+  <h2>Want a copy of your collection first?</h2>
+
+  <p>Ask for it in the same email and we will send you a CSV of every card in
+  your collection, with its value, before anything is deleted.</p>
+
+  <h2>Questions</h2>
+
+  <p>Email <a href="mailto:fiza321456@gmail.com">fiza321456@gmail.com</a> and
+  we will answer within 30 days.</p>
+
+  <footer>
+    Magpi · Operated by Fiza Solutions · fiza321456@gmail.com<br>
+    See also the <a href="./">Privacy Policy and Terms of Service</a>.
+  </footer>
+
+</div>
+</body>
+</html>
